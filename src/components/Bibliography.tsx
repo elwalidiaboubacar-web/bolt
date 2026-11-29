@@ -2,10 +2,13 @@ import ReferenceCard, { type ReferenceData } from '@/components/ReferenceCard';
 import SectionTitle from '@/components/SectionTitle';
 
 const BOOK: ReferenceData = {
-  citation:
-    "WEIR, Jamie et MURRAY, Alison D. Atlas d'anatomie clinique : radiologie et imagerie médicale. Traduction de la 1re édition anglaise par Antoine Dhem. Bruxelles : De Boeck Université, 2000. 248 p.",
-  url: 'https://share.google/j4gURZy9Bbw2s854j',
-  linkText: 'ODéBU+ - Anatomie et imagerie médicale',
+  citation: (
+    <>
+      WEIR, Jamie et MURRAY, Alison D.{' '}
+      <em>Atlas d&apos;anatomie clinique : radiologie et imagerie médicale</em>. Traduction de la
+      1re édition anglaise par Antoine Dhem. Bruxelles : De Boeck Université, 2000. 248 p.
+    </>
+  ),
   request:
     "Pour effectuer ma recherche de référence imprimée, je me suis rendue sur le catalogue Odébu du Service Commun de la Documentation (SCD) de l'Université de Poitiers. J'ai saisi la requête avec les mots-clés : \"Anatomie et imagerie médicale\".",
   reason:
@@ -13,11 +16,18 @@ const BOOK: ReferenceData = {
 };
 
 const ARTICLE: ReferenceData = {
-  citation:
-    "TRUPIA, Dilara Vanessa, GAGLIO, Gérald et MATHIEU-FRITZ, Alexandre. Comment l'IA s'invite-t-elle dans l'imagerie médicale ? Une approche comparative entre radiologie et dermatologie. Revue française des affaires sociales [en ligne]. 2026, n° 1 (janvier-mars), p. 151-172 [consulté le 06/11/2026].",
+  citation: (
+    <>
+      TRUPIA, Dilara Vanessa, GAGLIO, Gérald et MATHIEU-FRITZ, Alexandre. Comment l&apos;IA
+      s&apos;invite-t-elle dans l&apos;imagerie médicale ? Une approche comparative entre radiologie
+      et dermatologie. <em>Revue française des affaires sociales</em> [en ligne]. 2026, n° 1
+      (janvier-mars), p. 151-172.
+    </>
+  ),
   url: 'https://share.google/7xR8iyMB8R7IyI0cv',
   linkText:
     "Comment l'IA s'invite-t-elle dans l'imagerie médicale ? Une approche comparative entre radiologie et dermatologie - ODéBU+ - Université de Poitiers",
+  consultedDate: '06/11/2026',
   request:
     "Pour trouver cet article de recherche, je me suis servie du catalogue de la BU (Odébu) en utilisant les mots-clés : intelligence artificielle, radiologie, imagerie médicale et en filtrant les résultats pour n'afficher que les articles de revue évalués.",
   reason:
@@ -26,30 +36,49 @@ const ARTICLE: ReferenceData = {
 
 const WEB_SOURCES: ReferenceData[] = [
   {
-    citation:
-      "ANNONCES MÉDICALES. Radiologue - Annonces en radiologie : offres d'emploi et de remplacement [en ligne]. [s.d.] [consulté le 06/11/2026].",
+    citation: (
+      <>
+        ANNONCES MÉDICALES.{' '}
+        <em>Radiologue - Annonces en radiologie : offres d&apos;emploi et de remplacement</em> [en
+        ligne]. [s.d.].
+      </>
+    ),
     url: 'https://www.annonces-medicales.com',
     linkText: 'https://www.annonces-medicales.com',
+    consultedDate: '06/11/2026',
     request:
       "Pour trouver des informations concrètes sur l'insertion professionnelle et le marché de l'emploi du secteur, j'ai effectué une recherche sur un moteur de recherche avec les mots-clés : \"offres d'emploi\" radiologue remplacement installation.",
     reason:
       "J'ai choisi cette plateforme car elle permet d'analyser directement les besoins du marché du travail pour les radiologues (CDI, CDD, remplacements ou cessions d'installation). Cela apporte une vision réaliste et pratique des perspectives d'embauche après le cursus de spécialisation.",
   },
   {
-    citation:
-      "L'ÉTUDIANT. Devenir radiologue : métier, études, salaire [en ligne]. [s.d.] [consulté le 06/11/2026].",
+    citation: (
+      <>
+        L&apos;ÉTUDIANT. <em>Devenir radiologue : métier, études, salaire</em> [en ligne]. [s.d.].
+      </>
+    ),
     url: 'https://www.letudiant.fr/metiers/radiologue.html',
     linkText: 'https://www.letudiant.fr/metiers/radiologue.html',
+    consultedDate: '06/11/2026',
     request:
       'Pour documenter l\'aspect orientation et formation, j\'ai utilisé le moteur de recherche Google avec la requête : "Devenir Radiologue" site:letudiant.fr.',
     reason:
       "J'ai choisi cette source car c'est un portail d'orientation de référence pour les étudiants. Elle détaille clairement le parcours de formation (le passage par les études de santé, le concours de l'internat et la spécialisation), ainsi que la réalité du salaire et les conditions d'exercice du métier, ce qui répond directement à mes interrogations de poursuite d'études.",
   },
   {
-    citation:
-      "SOCIÉTÉ FRANÇAISE DE RADIOLOGIE (SFR). Dépistage organisé du cancer du sein : les propositions de la SIFEM pour faire évoluer le dispositif [en ligne]. [s.d.] [consulté le 06/11/2026].",
+    citation: (
+      <>
+        SOCIÉTÉ FRANÇAISE DE RADIOLOGIE (SFR).{' '}
+        <em>
+          Dépistage organisé du cancer du sein : les propositions de la SIFEM pour faire évoluer le
+          dispositif
+        </em>{' '}
+        [en ligne]. [s.d.].
+      </>
+    ),
     url: 'https://www.radiologie.fr',
     linkText: 'https://www.radiologie.fr',
+    consultedDate: '06/11/2026',
     request:
       'Pour trouver une source qui évoque directement des instances professionnelles du secteur, j\'ai effectué une recherche sur un moteur de recherche avec les mots-clés : "Société Française de Radiologie" actualités métier.',
     reason:
