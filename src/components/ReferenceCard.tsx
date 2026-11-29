@@ -1,7 +1,10 @@
+import type { ReactNode } from 'react';
+
 export interface ReferenceData {
-  citation: string;
-  url: string;
-  linkText?: string; // Ajout du texte personnalisé pour le lien
+  citation: ReactNode;
+  url?: string;
+  linkText?: string;
+  consultedDate?: string;
   request: string;
   reason: string;
 }
@@ -19,7 +22,7 @@ export default function ReferenceCard({
   reference,
   imageSrc,
   imageLabel,
-  imageAspect = "aspect-[3/4]",
+  imageAspect = 'aspect-[3/4]',
 }: ReferenceCardProps) {
   return (
     <article className="flex flex-col gap-8 md:flex-row md:items-start">
@@ -42,15 +45,22 @@ export default function ReferenceCard({
         <p>
           <strong className="font-semibold">Référence bibliographique :</strong>
           <br />
-          {reference.citation}{' '}
-          <a
-            href={reference.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-blue-600 underline hover:text-blue-800"
-          >
-            Disponible sur : {reference.linkText || reference.url}
-          </a>
+          {reference.citation}
+          {reference.url && (
+            <>
+              {' '}
+              Disponible à l&apos;adresse :{' '}
+              <a
+                href={reference.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="break-words text-blue-600 underline hover:text-blue-800"
+              >
+                {reference.linkText || reference.url}
+              </a>
+              {reference.consultedDate ? ` [consulté le ${reference.consultedDate}].` : '.'}
+            </>
+          )}
         </p>
         <p>
           <strong className="font-semibold">Requête :</strong> {reference.request}
