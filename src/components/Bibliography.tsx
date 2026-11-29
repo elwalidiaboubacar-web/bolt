@@ -14,7 +14,7 @@ const BOOK: ReferenceData = {
 
 const ARTICLE: ReferenceData = {
   citation:
-    "TRUPIA, Dilara Vanessa, GAGLIO, Gérald et MATHIEU-FRITZ, Alexandre. Comment l'IA s'invite-t-elle dans l'imagerie médicale ? Une approche comparative entre radiologie et dermatologie. Revue française des affaires sociales [en ligne]. 2026, n° 1 (janvier-mars), p. 151-172 [consulté le 29/11/2026].",
+    "TRUPIA, Dilara Vanessa, GAGLIO, Gérald et MATHIEU-FRITZ, Alexandre. Comment l'IA s'invite-t-elle dans l'imagerie médicale ? Une approche comparative entre radiologie et dermatologie. Revue française des affaires sociales [en ligne]. 2026, n° 1 (janvier-mars), p. 151-172 [consulté le 06/11/2026].",
   url: 'https://share.google/7xR8iyMB8R7IyI0cv',
   linkText:
     "Comment l'IA s'invite-t-elle dans l'imagerie médicale ? Une approche comparative entre radiologie et dermatologie - ODéBU+ - Université de Poitiers",
@@ -27,7 +27,7 @@ const ARTICLE: ReferenceData = {
 const WEB_SOURCES: ReferenceData[] = [
   {
     citation:
-      "ANNONCES MÉDICALES. Radiologue - Annonces en radiologie : offres d'emploi et de remplacement [en ligne]. [s.d.] [consulté le 29/11/2026].",
+      "ANNONCES MÉDICALES. Radiologue - Annonces en radiologie : offres d'emploi et de remplacement [en ligne]. [s.d.] [consulté le 06/11/2026].",
     url: 'https://www.annonces-medicales.com',
     linkText: 'https://www.annonces-medicales.com',
     request:
@@ -37,7 +37,7 @@ const WEB_SOURCES: ReferenceData[] = [
   },
   {
     citation:
-      "L'ÉTUDIANT. Devenir radiologue : métier, études, salaire [en ligne]. [s.d.] [consulté le 29/11/2026].",
+      "L'ÉTUDIANT. Devenir radiologue : métier, études, salaire [en ligne]. [s.d.] [consulté le 06/11/2026].",
     url: 'https://www.letudiant.fr/metiers/radiologue.html',
     linkText: 'https://www.letudiant.fr/metiers/radiologue.html',
     request:
@@ -47,7 +47,7 @@ const WEB_SOURCES: ReferenceData[] = [
   },
   {
     citation:
-      "SOCIÉTÉ FRANÇAISE DE RADIOLOGIE (SFR). Dépistage organisé du cancer du sein : les propositions de la SIFEM pour faire évoluer le dispositif [en ligne]. [s.d.] [consulté le 29/11/2026].",
+      "SOCIÉTÉ FRANÇAISE DE RADIOLOGIE (SFR). Dépistage organisé du cancer du sein : les propositions de la SIFEM pour faire évoluer le dispositif [en ligne]. [s.d.] [consulté le 06/11/2026].",
     url: 'https://www.radiologie.fr',
     linkText: 'https://www.radiologie.fr',
     request:
