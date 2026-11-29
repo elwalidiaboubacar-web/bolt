@@ -9,6 +9,8 @@ const BOOK: ReferenceData = {
       1re édition anglaise par Antoine Dhem. Bruxelles : De Boeck Université, 2000. 248 p.
     </>
   ),
+  url: 'https://share.google/j4gURZy9Bbw2s854j',
+  linkText: 'ODéBU+ - Anatomie et imagerie médicale',
   request:
     "Pour effectuer ma recherche de référence imprimée, je me suis rendue sur le catalogue Odébu du Service Commun de la Documentation (SCD) de l'Université de Poitiers. J'ai saisi la requête avec les mots-clés : \"Anatomie et imagerie médicale\".",
   reason:
